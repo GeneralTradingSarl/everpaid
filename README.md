@@ -48,8 +48,9 @@ Everpaid reads your invoices from **QuickBooks Online** or **Xero** and your pay
 
 <img src="images/13-proof.webp" alt="33,407 simulated payments, 19,543 approved alone, 0 wrong match approved alone" width="100%">
 
-- **Proved on test data:** 33,407 simulated payments from 1,500 made-up companies, 19,543 approved without anyone, none of them wrong. 161 automated tests.
-- **Simulated today:** QuickBooks, Xero, Stripe and the bank in the demonstration are simulators that follow the providers' public documentation.
+- **Proved on test data:** 33,407 simulated payments from 1,500 made-up companies, 19,543 approved without anyone, none of them wrong. 423 automated tests.
+- **Read on the real QuickBooks Online:** on 25 December 2026, on the sandbox company that Intuit gives to developers. 31 invoices announced, 31 received, each one compared with the QuickBooks screen: no difference.
+- **Still simulated:** Xero, Stripe and the bank in the demonstration are simulators that follow the providers' public documentation.
 - **Not yet done:** no real company uses it yet, and it does not write matches back into QuickBooks or Xero.
 
 ## Have it set up for your company
@@ -69,7 +70,7 @@ Everpaid lit vos factures (QuickBooks Online ou Xero) et vos paiements (Stripe e
 - Votre comptabilité n'est jamais modifiée.
 - Installation pour une entreprise : 500 $, une seule fois, sans abonnement chez moi.
 
-Les écrans sont réels, les entreprises montrées sont inventées, et aucune entreprise réelle ne l'utilise encore. Le code n'est pas publié.
+Les écrans sont réels et les entreprises montrées sont inventées. Le 25 décembre 2026, Everpaid a lu le vrai QuickBooks Online, sur l'entreprise d'essai qu'Intuit donne aux développeurs : 31 factures annoncées, 31 reçues. Aucune entreprise réelle ne l'utilise encore. Le code n'est pas publié.
 
 ---
 
